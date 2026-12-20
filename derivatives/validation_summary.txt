@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 29
+By severity:
+  ERROR: 13
+  WARNING: 8
+  INFO: 8
+By validator:
+  nwbinspector: 16
+  dandi: 13
+By standard:
+  N/A: 21
+  DANDI-LAYOUT: 8
